@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Infrastructure</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      font-weight: 300;
+      background: #f8f8f6;
+      color: #1a1a1a;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    main {
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+    }
+
+    h1 {
+      font-size: 0.75rem;
+      font-weight: 400;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: #999;
+      margin-bottom: 0.5rem;
+    }
+
+    a {
+      font-size: 1.1rem;
+      color: #1a1a1a;
+      text-decoration: none;
+      letter-spacing: 0.02em;
+      border-bottom: 1px solid #ccc;
+      padding-bottom: 2px;
+      transition: border-color 0.15s;
+    }
+
+    a:hover { border-color: #1a1a1a; }
+
+    .readme {
+      font-size: 0.85rem;
+      color: #999;
+      border-color: #e0e0e0;
+      margin-top: 0.5rem;
+    }
+
+    .readme:hover { color: #1a1a1a; border-color: #999; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>DevOps IaC // Terraform + Ansible + Jenkins</h1>
+    <a id="grafana" href="#" target="_blank">Grafana</a>
+    <a id="prometheus" href="#" target="_blank">Prometheus</a>
+    <a class="readme" href="https://github.com/M4raa/pps_devops/README.md" target="_blank">README</a>
+  </main>
+  <script>
+    const h = window.location.hostname;
+    document.getElementById('grafana').href    = `http://${h}:3000`;
+    document.getElementById('prometheus').href = `http://${h}:9090`;
+  </script>
+</body>
+</html>

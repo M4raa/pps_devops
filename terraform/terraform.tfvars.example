@@ -1,0 +1,2 @@
+vm_name  = "ubuntu-devops"
+ova_path = "/path/to/ova"
